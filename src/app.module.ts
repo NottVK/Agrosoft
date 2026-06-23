@@ -4,6 +4,8 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { UsuarioModule } from './usuario/usuario.module';
 import { CultivoRealModule } from './cultivo_real/cultivo_real.module';
 import { RolModule } from './rol/rol.module';
+import { TratamientoModule } from './tratamiento/tratamiento.module';
+import { AccionCorrectivaModule } from './accion_correctiva/accion_correctiva.module';
 
 @Module({
   imports: [
@@ -23,6 +25,8 @@ import { RolModule } from './rol/rol.module';
     UsuarioModule,
     RolModule,
     CultivoRealModule,
+    TratamientoModule,
+    AccionCorrectivaModule,
   ],
   controllers: [],
   providers: [],
